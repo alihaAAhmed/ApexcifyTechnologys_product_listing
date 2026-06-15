@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy | Pakistani Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>🇵🇰 <span class="gradient">ShopEasy Pakistan</span></h1>
+            <p>Discover amazing products from trusted Pakistani sellers</p>
+        </header>
+
+        <!-- Cart Icon -->
+        <div class="cart-icon" id="cartIcon">
+            <span class="cart-emoji">🛒</span>
+            <span class="cart-count" id="cartCount">0</span>
+        </div>
+
+        <!-- Cart Sidebar -->
+        <div class="cart-sidebar" id="cartSidebar">
+            <div class="cart-header">
+                <h3>Your Shopping Cart</h3>
+                <button class="close-cart" id="closeCart">✕</button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <p class="empty-cart">Your cart is empty</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span class="total-amount" id="cartTotal">PKR 0</span>
+                </div>
+                <button class="checkout-btn" id="checkoutBtn">Checkout →</button>
+            </div>
+        </div>
+
+        <!-- Filter Section -->
+        <div class="filter-section">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Products</button>
+                <button class="filter-btn" data-filter="electronics">Electronics</button>
+                <button class="filter-btn" data-filter="fashion">Fashion</button>
+                <button class="filter-btn" data-filter="home">Home & Living</button>
+                <button class="filter-btn" data-filter="sports">Sports</button>
+            </div>
+        </div>
+
+        <!-- Products Grid (All products show in grid) -->
+        <div class="products-grid" id="productsGrid">
+            <!-- Products will be displayed here -->
+        </div>
+
+        <!-- Navigation (Next/Previous for featured view) -->
+        <div class="featured-section">
+            <h3>✨ Featured Product of the Day</h3>
+            <div class="product-container">
+                <div class="product-card" id="productCard">
+                    <div class="product-image" id="productImage">
+                        <img src="" alt="Product Image" id="featuredImg">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category" id="productCategory">Electronics</div>
+                        <h2 class="product-title" id="productTitle">Product Title</h2>
+                        <p class="product-description" id="productDescription">Product description goes here</p>
+                        <div class="product-meta">
+                            <div class="product-price" id="productPrice">PKR 0</div>
+                            <div class="product-owner" id="productOwner">
+                                <span class="owner-icon">🏪</span>
+                                <span>Seller Name</span>
+                            </div>
+                        </div>
+                        <div class="product-rating" id="productRating">
+                            <span>★★★★★</span>
+                            <span class="rating-count">(0 reviews)</span>
+                        </div>
+                        <button class="add-to-cart-btn" id="addToCartFeatured">Add to Cart 🛒</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation Buttons -->
+            <div class="navigation">
+    <button class="nav-btn prev-btn" id="prevBtn">
+        <span>←</span> Previous
+    </button>
+    <div class="product-counter" id="productCounter">
+        <span id="currentIndex">1</span> / <span id="totalProducts">0</span>
+    </div>
+    <button class="nav-btn next-btn" id="nextBtn">
+        Next <span>→</span>
+    </button>
+</div>
+
+    <footer class="footer">
+        <p>© 2025 ShopEasy Pakistan | Apexcify Technologies</p>
+        <p>📍 Karachi | Lahore | Islamabad</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
